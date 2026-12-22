@@ -3,7 +3,7 @@
 **Cybersecurity & Machine Learning Graduate — Politecnico di Torino**  
 Self-supervised learning (JEPA) · Network intrusion detection
 
-📍 Turin, Italy · 📬 virtsudo@proton.me · [LinkedIn](https://www.linkedin.com/in/virtsudo)
+📍 Turin, Italy · [Portfolio](https://www.virtsudo.me) · 📬 virtsudo@proton.me · [LinkedIn](https://www.linkedin.com/in/virtsudo)
 
 ---
 
